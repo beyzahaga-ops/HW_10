@@ -1,0 +1,121 @@
+    1  whoami
+    2  clear
+    3  cls
+    4  pwd
+    5  cd
+    6  pwd
+    7  cd desktop
+    8  ls
+    9  cd bpglg.txt
+   10  pwd
+   11  cd ..
+   12  pwd
+   13  clear
+   14  pwd
+   15  cd SQL
+   16  ls
+   17  pwd
+   18  clear
+   19  date
+   20  clear
+   21  git config --global user.name Beyza
+   22  clear
+   23  pwd
+   24  cd SQL
+   25  clear
+   26  pwd desktop
+   27  desktop
+   28  clear
+   29  pwd
+   30  cd desktop
+   31  cd SQL
+   32  git init
+   33  git add .
+   34  git commit -m "ilk Versiyon"
+   35  clear
+   36  git config --global user.name beyzahaga-ops
+   37  git config --global user.email beyzahaga@gmail.com
+   38  pwd
+   39  git init
+   40  git add .
+   41  git commit -m "ilk Versiyon"
+   42  git push
+   43  git remote add origin https://github.com/beyzahaga-ops/Deneme.git
+   44  git push -u origin master
+   45  clear
+   46  git branch
+   47  git branch beyza
+   48  git branch
+   49  git branch emma
+   50  git branch
+   51  git chechout beyza
+   52  git checkout beyza
+   53  git checkout master
+   54  git branch
+   55  git checkout beyza
+   56  git checkout master
+   57  clear
+   58  git add .
+   59  git commit -m "Master ilk commit"
+   60  git checkout beyza
+   61  git add .
+   62  git commit -m "v1"
+   63  git checkout master
+   64  git merge beyza
+   65  git add .
+   66  git commit -m "v2"
+   67  git push
+   68  git checkout beyza
+   69  git merge master
+   70  git add .
+   71  git commit -m "son hali"
+   72  clear
+   73  git branch
+   74  git push
+   75  git push --set upstream origin beyza
+   76  git push --set-upstream origin beyza
+   77  git add .
+   78  git commit -m "Son Versiyon"
+   79  git push
+   80  clear
+   81  git add .
+   82  git commit -m "son versiyon"
+   83  git push
+   84  clear
+   85  pwd
+   86  cd Odev
+   87  cd desktop
+   88  pwd desktop
+   89  clear
+   90  mkdir Odev
+   91  cd Odev
+   92  git clone https://github.com/beyzahaga-ops/HW_10
+   93  cd HW_10
+   94  touch text_ignore.txt
+   95  clear
+   96  cd Odev
+   97  cd HW_10
+   98  clear
+   99  git clone https://github.com/beyzahaga-ops/HW_10
+  100  cd HW_10
+  101  touch text_ignore_txt
+  102  notepad .gitignore
+  103  git status
+  104  git add .gitignore
+  105  git commit -m "Added text_ignore.txt to.gitignore"
+  106  touch main_text.txt
+  107  git add .
+  108  git commit -m "Added main_text.txt"
+  109  git branch develop
+  110  git checkout develop
+  111  touch develop_test.txt
+  112  git add .
+  113  git commit -m "Added develop_test.txt"
+  114  notepad develop_test.txt
+  115  git status
+  116  git add .
+  117  git commit -m "Updated develop_test.txt with new changes"
+  118  git checkout main
+  119  git merge develop
+  120  git log --oneline --graph --decorate --all
+  121  history > command_list.csv
